@@ -39,7 +39,7 @@ jobs:
         run: |
           if grep -rl "huggingface.co/rhasspy" dist/assets; then echo "Piper still points at Hugging Face"; exit 1; fi
           du -sh dist dist/models
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
